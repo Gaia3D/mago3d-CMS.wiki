@@ -1,0 +1,1 @@
+![](https://github.com/Gaia3D/mago3d/blob/feature/readme/img/logo_mago3d.png)
